@@ -1,0 +1,30 @@
+nest new auth-concepts
+npm i prisma @prisma/client
+npx prisma init
+
+// create schema then 
+npx prisma generate
+
+npx prisma migrate dev --name init
+npm i --save @nestjs/config
+
+
+nest generate module prisma
+nest generate service prisma
+
+//DTO purpose
+
+npm i --save class-validator class-transformer
+
+//passwordHashing
+
+npm i bcrypt
+npm i --save-dev @types/bcrypt
+npm install --save @nestjs/jwt
+
+//gaurding Routes
+npm install --save @nestjs/jwt passport-jwt
+npm install --save-dev @types/passport-jwt
+
+//Dto reuse the property perpose[update anything]
+npm i @nestjs/mapped-types
