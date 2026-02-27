@@ -1,0 +1,18 @@
+nest new file-upload-concepts
+npm i prisma @prisma/@client
+npm prisma init
+
+
+//create schema after that 
+
+npx prisma generate 
+npx prisma migrate dev --name init
+
+//config helping in load env variable
+//cloudinary and multer for file upload purpose
+npm i cloudinary multer @nestjs/config
+
+npm install --save-dev @types/multer
+
+//file intercepter
+npm i @nestjs/platform-express
